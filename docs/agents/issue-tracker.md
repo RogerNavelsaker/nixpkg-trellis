@@ -44,7 +44,7 @@ Run these from the checkout whose `.seeds/` you want to analyze:
 
 ## Expertise & outcome tracking (Mulch `mulch`)
 
-- **Query prior context**: `mulch prime`, `mulch query [domain]`, or `mulch search "<query>"`.
+- **Query prior context**: `mulch prime`, `mulch query --domain <domain>`, or `mulch search "<query>"`.
 - **Record insights / decisions / failures**:
   `mulch record <domain> --type <convention|pattern|failure|decision|reference|guide> --description "..." --evidence-seeds <id>`
   (for `decision`, prefer `--title "..." --rationale "..."`; for `failure`, provide `--description "..." --resolution "..."`).
