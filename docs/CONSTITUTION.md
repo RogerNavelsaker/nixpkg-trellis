@@ -113,7 +113,7 @@ constraints.
 
 ### Ingestion rule
 
-Audit findings are recorded **only** as seeds issues via the `sd` CLI
+Audit findings are recorded **only** as seeds issues via the `seeds` CLI
 (labeled `audit` plus the auditor's own label). No auditor writes
 directly to the DB or calls a new endpoint. The seed is the durable,
 auditable record — this preserves Article IX: auditors cannot modify
